@@ -1,0 +1,395 @@
+{
+	"info": {
+		"_postman_id": "5cb032d1-e053-420a-bc07-59b7c140c1e5",
+		"name": "Gorest",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "30376820"
+	},
+	"item": [
+		{
+			"name": "Info dos Users",
+			"event": [
+				{
+					"listen": "prerequest",
+					"script": {
+						"exec": [
+							""
+						],
+						"type": "text/javascript"
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{token}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "id",
+						"value": "5354486",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"_id\": \"string\",\r\n  \"username\": \"string\",\r\n  \"discriminator\": \"string\",\r\n  \"display_name\": \"string\",\r\n  \"avatar\": {\r\n    \"_id\": \"string\",\r\n    \"tag\": \"string\",\r\n    \"filename\": \"string\",\r\n    \"metadata\": {\r\n      \"type\": \"File\"\r\n    },\r\n    \"content_type\": \"string\",\r\n    \"size\": 0,\r\n    \"deleted\": true,\r\n    \"reported\": true,\r\n    \"message_id\": \"string\",\r\n    \"user_id\": \"string\",\r\n    \"server_id\": \"string\",\r\n    \"object_id\": \"string\"\r\n  },\r\n  \"relations\": [\r\n    {\r\n      \"_id\": \"string\",\r\n      \"status\": \"None\"\r\n    }\r\n  ],\r\n  \"badges\": 0,\r\n  \"status\": {\r\n    \"text\": \"string\",\r\n    \"presence\": \"Online\"\r\n  },\r\n  \"profile\": {\r\n    \"content\": \"string\",\r\n    \"background\": {\r\n      \"_id\": \"string\",\r\n      \"tag\": \"string\",\r\n      \"filename\": \"string\",\r\n      \"metadata\": {\r\n        \"type\": \"File\"\r\n      },\r\n      \"content_type\": \"string\",\r\n      \"size\": 0,\r\n      \"deleted\": true,\r\n      \"reported\": true,\r\n      \"message_id\": \"string\",\r\n      \"user_id\": \"string\",\r\n      \"server_id\": \"string\",\r\n      \"object_id\": \"string\"\r\n    }\r\n  },\r\n  \"flags\": 0,\r\n  \"privileged\": true,\r\n  \"bot\": {\r\n    \"owner\": \"string\"\r\n  },\r\n  \"relationship\": \"None\",\r\n  \"online\": true\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://gorest.co.in/public/v2/users",
+					"protocol": "https",
+					"host": [
+						"gorest",
+						"co",
+						"in"
+					],
+					"path": [
+						"public",
+						"v2",
+						"users"
+					]
+				},
+				"description": "Este collection responde com os posts dos usuários."
+			},
+			"response": []
+		},
+		{
+			"name": "Criar usario",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{token}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n        \"id\": 628219,\r\n        \"name\": \"Antonio\",\r\n        \"email\": \"toninho@hotmail.com\",\r\n        \"gender\": \"male\",\r\n        \"status\": \"active\"\r\n    }",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://gorest.co.in/public/v2/users",
+					"protocol": "https",
+					"host": [
+						"gorest",
+						"co",
+						"in"
+					],
+					"path": [
+						"public",
+						"v2",
+						"users"
+					],
+					"query": [
+						{
+							"key": "",
+							"value": "",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Mudar info de user",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "4348c1c5dc44f2fd15acdea2ab62e802c513456b7257270cf6b24ace1b77f891",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n        \"id\": 5354680,\r\n        \"name\": \"Artur\",\r\n        \"email\": \"arturjorge@gmail.com\",\r\n        \"gender\": \"male\",\r\n        \"status\": \"active\"\r\n    }",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://gorest.co.in/public/v2/users/5354680",
+					"protocol": "https",
+					"host": [
+						"gorest",
+						"co",
+						"in"
+					],
+					"path": [
+						"public",
+						"v2",
+						"users",
+						"5354680"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Deletar user",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{token}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "https://gorest.co.in/public/v2/users/5354709",
+					"protocol": "https",
+					"host": [
+						"gorest",
+						"co",
+						"in"
+					],
+					"path": [
+						"public",
+						"v2",
+						"users",
+						"5354709"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Obter dados de um User",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{token}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://gorest.co.in/public/v2/users/?id=5354657",
+					"protocol": "https",
+					"host": [
+						"gorest",
+						"co",
+						"in"
+					],
+					"path": [
+						"public",
+						"v2",
+						"users",
+						""
+					],
+					"query": [
+						{
+							"key": "id",
+							"value": "5354657"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Posts dos Users",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{token}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://gorest.co.in/public/v2/posts",
+					"protocol": "https",
+					"host": [
+						"gorest",
+						"co",
+						"in"
+					],
+					"path": [
+						"public",
+						"v2",
+						"posts"
+					],
+					"query": [
+						{
+							"key": "id",
+							"value": "5354489",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Criar postagem",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{token}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n        \"id\": 75717,\r\n        \"user_id\": 5354680,\r\n        \"title\": \"Obrigado!.\",\r\n        \"body\": \"Muito obrigado a quem me fez o bolo de cenoura.\"\r\n    }",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://gorest.co.in/public/v2/users/5354680/posts",
+					"protocol": "https",
+					"host": [
+						"gorest",
+						"co",
+						"in"
+					],
+					"path": [
+						"public",
+						"v2",
+						"users",
+						"5354680",
+						"posts"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Ver postagens de um user",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "b28b9cbe8eb0a35fd985f6491deb546b7e671ea9ce99a81bb07c8732a419154a",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://gorest.co.in/public/v2/users/5354680/posts",
+					"protocol": "https",
+					"host": [
+						"gorest",
+						"co",
+						"in"
+					],
+					"path": [
+						"public",
+						"v2",
+						"users",
+						"5354680",
+						"posts"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Coments dos Users",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "b28b9cbe8eb0a35fd985f6491deb546b7e671ea9ce99a81bb07c8732a419154a",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://gorest.co.in/public/v2/comments",
+					"protocol": "https",
+					"host": [
+						"gorest",
+						"co",
+						"in"
+					],
+					"path": [
+						"public",
+						"v2",
+						"comments"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
